@@ -4,6 +4,8 @@ You take a course on exchange. Will it count when you get home?
 
 Universities publish the rule: how similar the content must be, how many class hours, who has to agree and by when. Students still have to apply it to two syllabi themselves, often in two languages. Syllabus Passport does the counting and shows the source line behind every number.
 
+**Try it:** https://bo-lee-programming.github.io/syllabus-passport/
+
 ![Result for one course pair](docs/screens/01_result.png)
 
 ## What you can do
