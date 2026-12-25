@@ -1,0 +1,38 @@
+{
+  "id": "host-mit-6-006",
+  "side": "host",
+  "institution": "MIT OpenCourseWare",
+  "course_number": "6.006",
+  "title": "Introduction to Algorithms",
+  "term": "Spring 2020",
+  "instructors": [
+    "Prof. Erik Demaine",
+    "Dr. Jason Ku",
+    "Prof. Justin Solomon"
+  ],
+  "level": "Undergraduate",
+  "language": "en",
+  "urls": {
+    "home": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/",
+    "syllabus": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/syllabus/",
+    "calendar": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/calendar/"
+  },
+  "fetched_utc": "2026-12-04T22:17:38Z",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "attribution": "Erik Demaine, Jason Ku, Justin Solomon. Introduction to Algorithms. Spring 2020. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu/. License: Creative Commons BY-NC-SA.",
+  "attribution_format_source": {
+    "url": "https://mitocw.zendesk.com/hc/en-us/articles/5021398517019-How-do-I-properly-cite-my-reuse-of-MIT-OpenCourseWare-materials",
+    "verbatim_format": "[Author's Name]. [Course Title]. [Term]. Massachusetts Institute of Technology: MIT OpenCouseWare, https://ocw.mit.edu/. License: Creative Commons BY-NC-SA.",
+    "note": "OCW's own format line spells 'OpenCouseWare' (sic); the attribution above fills that format with the spelling corrected. Saved copy: sources/_licenses/mit-ocw-citation-guidance.txt"
+  },
+  "meeting_pattern_quote": "Lectures: 1 hr / session; 2 sessions / week\nRecitations: 1 hr / session; 2 sessions / week",
+  "units_quote": null,
+  "units_note": "No units/credits statement appears on the OCW home, syllabus or calendar page of this course.",
+  "sha256": {
+    "raw/home.html": "6e449e9ca54543a90f4f6be90ee167d92d7df96723f679c027b47706a885c2be",
+    "raw/syllabus.html": "e6aa92cde0456249b4d902c0d1c77dbae229079500331cc2c5523b4841fdb162",
+    "raw/calendar.html": "1c71e1984a527fe7a9fd26a53b236952ac016538dace686bb5748dad17ac4044"
+  },
+  "text_extraction": "sources/_tools/html2text.mjs"
+}

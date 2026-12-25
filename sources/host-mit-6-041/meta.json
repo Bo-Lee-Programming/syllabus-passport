@@ -1,0 +1,36 @@
+{
+  "id": "host-mit-6-041",
+  "side": "host",
+  "institution": "MIT OpenCourseWare",
+  "course_number": "6.041",
+  "title": "Probabilistic Systems Analysis and Applied Probability",
+  "term": "Fall 2010",
+  "instructors": [
+    "Prof. John Tsitsiklis"
+  ],
+  "level": "Undergraduate",
+  "language": "en",
+  "urls": {
+    "home": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/",
+    "syllabus": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/pages/syllabus/",
+    "calendar": "https://ocw.mit.edu/courses/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/pages/calendar/"
+  },
+  "fetched_utc": "2026-12-04T22:17:31Z",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "attribution": "John Tsitsiklis. Probabilistic Systems Analysis and Applied Probability. Fall 2010. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu/. License: Creative Commons BY-NC-SA.",
+  "attribution_format_source": {
+    "url": "https://mitocw.zendesk.com/hc/en-us/articles/5021398517019-How-do-I-properly-cite-my-reuse-of-MIT-OpenCourseWare-materials",
+    "verbatim_format": "[Author's Name]. [Course Title]. [Term]. Massachusetts Institute of Technology: MIT OpenCouseWare, https://ocw.mit.edu/. License: Creative Commons BY-NC-SA.",
+    "note": "OCW's own format line spells 'OpenCouseWare' (sic); the attribution above fills that format with the spelling corrected. Saved copy: sources/_licenses/mit-ocw-citation-guidance.txt"
+  },
+  "meeting_pattern_quote": "Lectures: 2 sessions / week, 1 hour / session\nRecitations: 2 sessions / week, 1 hour / session\nTutorials: 1 session / week, 1 hour / session",
+  "units_quote": null,
+  "units_note": "No units/credits statement appears on the OCW home, syllabus or calendar page of this course.",
+  "sha256": {
+    "raw/home.html": "74a26075e58ea4f92850e39c96e1470ef1b1152eb454111a30b31cd9624f5a71",
+    "raw/syllabus.html": "7f3e5ee126ede79e35ae148550e2c45366971de64dffa6e4c25f66d6b80067e8",
+    "raw/calendar.html": "55efa8e22eb480ba6e7874ca27bf59c2a500f2cae1768ab4beeb3c74dceb7a21"
+  },
+  "text_extraction": "sources/_tools/html2text.mjs"
+}

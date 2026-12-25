@@ -1,0 +1,37 @@
+{
+  "id": "host-mit-18-05",
+  "side": "host",
+  "institution": "MIT OpenCourseWare",
+  "course_number": "18.05",
+  "title": "Introduction to Probability and Statistics",
+  "term": "Spring 2022",
+  "instructors": [
+    "Dr. Jeremy Orloff",
+    "Dr. Jennifer French Kamrin"
+  ],
+  "level": "Undergraduate",
+  "language": "en",
+  "urls": {
+    "home": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/",
+    "syllabus": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/syllabus/",
+    "calendar": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/calendar/"
+  },
+  "fetched_utc": "2026-12-04T22:17:34Z",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "attribution": "Jeremy Orloff, Jennifer French Kamrin. Introduction to Probability and Statistics. Spring 2022. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu/. License: Creative Commons BY-NC-SA.",
+  "attribution_format_source": {
+    "url": "https://mitocw.zendesk.com/hc/en-us/articles/5021398517019-How-do-I-properly-cite-my-reuse-of-MIT-OpenCourseWare-materials",
+    "verbatim_format": "[Author's Name]. [Course Title]. [Term]. Massachusetts Institute of Technology: MIT OpenCouseWare, https://ocw.mit.edu/. License: Creative Commons BY-NC-SA.",
+    "note": "OCW's own format line spells 'OpenCouseWare' (sic); the attribution above fills that format with the spelling corrected. Saved copy: sources/_licenses/mit-ocw-citation-guidance.txt"
+  },
+  "meeting_pattern_quote": "Lectures: 2 sessions / week, 80 minutes / session\nStudios: 1 session / week, 50 minutes / session",
+  "units_quote": null,
+  "units_note": "No units/credits statement appears on the OCW home, syllabus or calendar page of this course.",
+  "sha256": {
+    "raw/home.html": "7413f3790c8db410ac9249c92aa57af45a6c7c0ca83d999a3c469d6847168fb6",
+    "raw/syllabus.html": "b163ebe916d58db40792ed5f350f0b88ea6bf84520fc73b322cdb08d87367cfc",
+    "raw/calendar.html": "5c7b6e639559d2c8eb840282eeb2fd7c7fa8ccdad4b21776897405270ff0b5ef"
+  },
+  "text_extraction": "sources/_tools/html2text.mjs"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "home-ntu-statistics-102S113",
+  "side": "home",
+  "institution": "國立臺灣大學（臺大開放式課程 NTU OpenCourseWare）",
+  "title": "統計學",
+  "title_en": "Statistics",
+  "instructors": [
+    "劉仁沛"
+  ],
+  "instructors_note": "單元 11–15 標題註明「蔡政安 副教授」",
+  "term": "授課日期｜2013 年 9 月",
+  "language": "zh-Hant",
+  "urls": [
+    "https://ocw.aca.ntu.edu.tw/courses/102S113"
+  ],
+  "fetched_utc": "2026-12-05T01:05:39Z",
+  "license": "創用 CC「姓名標示-非商業性-相同方式分享」3.0 臺灣版 (CC BY-NC-SA 3.0 TW)",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/tw/",
+  "license_quote": "本作品除另有註明外，採創用 CC「姓名標示-非商業性-相同方式分享」3.0 臺灣版授權釋出。",
+  "license_policy_url": "https://ocw.aca.ntu.edu.tw/about/copyright",
+  "license_on_course_page": "課程頁本身印有上述授權句，並連到 https://creativecommons.org/licenses/by-nc-sa/3.0/tw/",
+  "license_exceptions": "授權句帶「除另有註明外」；網站版權聲明另列出個別素材可能適用的其他標章（例如「本作品由「著作權人XXXXX」授權本課程使用，您如需利用本作品，請另行向權利人取得授權。」、合理使用、公共領域等）。此處只保存課程頁文字，未下載講義或影片。",
+  "attribution": "統計學（Statistics），劉仁沛，臺大開放式課程，https://ocw.aca.ntu.edu.tw/courses/102S113",
+  "credits_quote": "學分數：3 學分",
+  "hours_quote": null,
+  "lecture_count_quote": "本課程共 15 講",
+  "dept_quote": "開課單位：農藝學系",
+  "schedule_form": "單元清單（15 講；無週次、無每單元時數）。單元標題為英文，課程概述／目標／要求／評量為中文。",
+  "extraction": "node sources/_tools/html2text_zh.mjs raw/*.html --to=展開單元內容 > syllabus.txt",
+  "sha256": {
+    "raw/course-102S113.html": "800cbd4931b21301243123b12c804d69f7bd7ebff94d8ab7b6e60173e4a760dd"
+  }
+}

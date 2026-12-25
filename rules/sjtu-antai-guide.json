@@ -1,0 +1,272 @@
+{
+  "id": "sjtu-antai-guide",
+  "name_zh": "安泰经济与管理学院本科生学分转换/豁免申请指南",
+  "name_en": "Antai College of Economics and Management: Undergraduate Credit Transfer / Exemption Application Guide (unofficial English rendering)",
+  "issuer": "上海交通大学安泰经济与管理学院",
+  "document_number": null,
+  "issued_date": null,
+  "issued_date_note": "No date is printed on the slides. PDF metadata CreationDate is 2023-12-15 (Microsoft PowerPoint 2016); the file sits under an upload path dated 20250103 and the server Last-Modified header is 2025-01-03.",
+  "effective_date": null,
+  "source_url": "https://www.acem.sjtu.edu.cn/ueditor/jsp/upload/file/20250103/1735894780342056535.pdf",
+  "viewed_utc": "2026-12-05T01:01Z",
+  "status_note": "Not confirmed as the current version: the PDF was fetched by direct URL and the college web page that links to it was not located. The guide predates the university rule that took effect 2026-06-20: its page 2 shows a screenshot of the university page under the earlier title 上海交通大学本科生学分转换管理办法实施细则（2016年9月修订）.",
+  "overlay_of": {
+    "id": "sjtu-university-2026",
+    "note": "College-level guide layered on the university rule. It predates the 2026 university rule (it was written against the 2016 revision shown on its page 2) and itself defers to the university rule: pages 3, 4 and 5 carry the footer 其他要求以学校管理办法实施细则为准. Where the guide is silent, read the university profile; where the two differ, the guide's own footer points to the university rule for 'other requirements'."
+  },
+  "earlier_version": {
+    "url": "https://www.acem.sjtu.edu.cn/ueditor/jsp/upload/file/20211230/1640856512465095975.pdf",
+    "note": "Two-page text version (upload path 20211230, PDF CreationDate 2019-12-12). Read in full for comparison only; no parameter value here is taken from it. It already had the 70% wording, the many-to-one rule, the two course exams, and 1 credit = 16 class hours of 45 minutes. It did not have the advance instructor-consent wording, the 48-hour example or the week 1-16 window in that form."
+  },
+  "params": {
+    "content_similarity_threshold": {
+      "state": "explicit",
+      "value": 0.7,
+      "quote_zh": "申请转换的课程，需提前取得我校任课老师同意，要求双方学校课程内容大致相同或相近（一般为70%）且换算后学分不低于我校学分",
+      "locator": "page 3, bullet 1",
+      "gloss_en": "Course content at the two schools must be largely the same or close (generally 70%).",
+      "note": "The figure is qualified by 一般为 (generally), so it is a guide figure, not a stated hard floor. The slide does not say what the 70% is measured over."
+    },
+    "content_similarity_wording": {
+      "state": "explicit",
+      "value": "大致相同或相近（一般为70%）",
+      "quote_zh": "申请转换的课程，需提前取得我校任课老师同意，要求双方学校课程内容大致相同或相近（一般为70%）且换算后学分不低于我校学分",
+      "locator": "page 3, bullet 1",
+      "gloss_en": "Largely the same or close (generally 70%)."
+    },
+    "who_decides_similarity": {
+      "state": "our_reading",
+      "value": "我校任课老师（审核流程：注册与学务中心初审→开课学院教学秘书→任课老师→学生所在学院主管院长→学生提交成绩单原件→注册与学务中心终审）",
+      "quote_zh": "申请转换的课程，需提前取得我校任课老师同意，要求双方学校课程内容大致相同或相近（一般为70%）且换算后学分不低于我校学分",
+      "locator": "page 3, bullet 1; page 6 flowchart",
+      "gloss_en": "The home course instructor: consent must be obtained in advance, and the instructor is the third step of the review flow on page 6.",
+      "note": "The guide never says in a sentence who judges similarity; this is read from the consent requirement plus the flowchart. The flowchart boxes are 注册与学务中心初审 / 开课学院教学秘书 / 任课老师 / 学生所在学院主管院长 / 学生提交成绩单原件 / 注册与学务中心终审."
+    },
+    "hours_per_credit": {
+      "state": "explicit",
+      "value": 16,
+      "quote_zh": "我校学分与学时的对应关系为1学分对应16学时（每学时45分钟），如申请转换3学分的我校课程，对方学校总学时应不少于48学时。",
+      "locator": "page 7, bullet 1",
+      "gloss_en": "1 credit corresponds to 16 class hours."
+    },
+    "minutes_per_class_hour": {
+      "state": "explicit",
+      "value": 45,
+      "quote_zh": "我校学分与学时的对应关系为1学分对应16学时（每学时45分钟），如申请转换3学分的我校课程，对方学校总学时应不少于48学时。",
+      "locator": "page 7, bullet 1",
+      "gloss_en": "Each class hour is 45 minutes."
+    },
+    "counts_only_classroom_hours": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": "我校学分与学时的对应关系为1学分对应16学时（每学时45分钟），如申请转换3学分的我校课程，对方学校总学时应不少于48学时。",
+      "locator": "page 7, bullet 1",
+      "gloss_en": "The guide speaks of the host's 总学时 (total class hours) and does not say whether only classroom hours count.",
+      "note": "Falls back to the university rule, which counts classroom hours only."
+    },
+    "credit_conversion_formula": {
+      "state": "our_reading",
+      "value": "home_credits = host_total_class_hours / 16",
+      "quote_zh": "对方学校的学分数不等同于我校学分数，是否满足标准应按学分学时对应关系计算。",
+      "locator": "page 7, bullet 2",
+      "gloss_en": "Host credits are not the same as home credits; whether the standard is met is worked out from the credit-to-hour relation.",
+      "note": "No formula is written out; division by 16 is our reading of 'credit-to-hour relation' together with the 48-hour example."
+    },
+    "credit_conversion_worked_example": {
+      "state": "explicit",
+      "value": "如申请转换3学分的我校课程，对方学校总学时应不少于48学时。",
+      "quote_zh": "我校学分与学时的对应关系为1学分对应16学时（每学时45分钟），如申请转换3学分的我校课程，对方学校总学时应不少于48学时。",
+      "locator": "page 7, bullet 1",
+      "gloss_en": "To transfer a 3-credit home course, the host course's total hours should be at least 48.",
+      "note": "The form screenshot on page 7 also shows a sample row in which a host course listed with 3 credits is mapped to a 2-credit home course; that is an illustration inside an image, not a written rule."
+    },
+    "rounding": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "No rounding rule and no fractional example.",
+      "note": "Falls back to the university rule's example (2.25 recognised as 2)."
+    },
+    "converted_credits_must_not_be_lower": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "申请转换的课程，需提前取得我校任课老师同意，要求双方学校课程内容大致相同或相近（一般为70%）且换算后学分不低于我校学分",
+      "locator": "page 3, bullet 1",
+      "gloss_en": "Credits after conversion must not be lower than the home course's credits."
+    },
+    "min_total_hours_for_3_credit_course": {
+      "state": "explicit",
+      "value": 48,
+      "quote_zh": "我校学分与学时的对应关系为1学分对应16学时（每学时45分钟），如申请转换3学分的我校课程，对方学校总学时应不少于48学时。",
+      "locator": "page 7, bullet 1",
+      "gloss_en": "For a 3-credit home course the host's total hours should be no fewer than 48."
+    },
+    "many_host_to_one_home_allowed": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "可以多门国外课程转换一门本校课程，不可一门国外课程转换多门本校课程",
+      "locator": "page 3, bullet 3",
+      "gloss_en": "Several foreign courses may be transferred as one home course.",
+      "note": "Page 9 (CAN) adds: 可以用两门课程相加的学分转换一门课程的学分.",
+      "more_quotes": [
+        {
+          "quote_zh": "可以用两门课程相加的学分转换一门课程的学分",
+          "locator": "page 9, CAN, bullet 2"
+        }
+      ]
+    },
+    "one_host_to_many_home_allowed": {
+      "state": "explicit",
+      "value": false,
+      "quote_zh": "可以多门国外课程转换一门本校课程，不可一门国外课程转换多门本校课程",
+      "locator": "page 3, bullet 3",
+      "gloss_en": "One foreign course may not be transferred as several home courses."
+    },
+    "same_course_reusable": {
+      "state": "explicit",
+      "value": false,
+      "quote_zh": "同一课程不能重复用于申请两门课程的学分转换",
+      "locator": "page 9, CANNOT, bullet 3",
+      "gloss_en": "The same course cannot be used again to apply for the transfer of two courses."
+    },
+    "prior_approval_required": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "申请转换的课程，需提前取得我校任课老师同意，要求双方学校课程内容大致相同或相近（一般为70%）且换算后学分不低于我校学分",
+      "locator": "page 3, bullet 1",
+      "gloss_en": "The home course instructor's consent must be obtained in advance for a course to be transferred.",
+      "note": "By whom: 我校任课老师 (the instructor of the home course). Section headings on pages 2-4 mark this as a before-departure step (出行前)."
+    },
+    "pass_required": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "外校不及格课程不得申请学分转换",
+      "locator": "page 9, CANNOT, bullet 4",
+      "gloss_en": "A course failed at the other school cannot be applied for transfer."
+    },
+    "grade_recording": {
+      "state": "explicit",
+      "value": "pass_no_gpa",
+      "quote_zh": "学分转换（符合学分转换条件的课程经学生申请、院系认定及教务处审核可转换成我校对应课程的，按我校课程的代码、名称及学分登入，成绩大表显示“P”，不计算学积分）",
+      "locator": "page 3, lead paragraph",
+      "gloss_en": "Entered under the home course's code, name and credits; the transcript shows P; not counted in the grade point.",
+      "note": "Page 8 repeats: 成绩单上显示为“P”."
+    },
+    "application_window": {
+      "state": "explicit",
+      "value": "交流返校后首个学期开学后第1-16周",
+      "quote_zh": "申请及处理时间：学生交流返校后首个学期开学后第1-16周受理，逾期视为自动放弃。",
+      "locator": "page 5, bullet 1",
+      "gloss_en": "Accepted in weeks 1-16 of the first semester after returning from exchange."
+    },
+    "late_consequence": {
+      "state": "explicit",
+      "value": "逾期视为自动放弃",
+      "quote_zh": "申请及处理时间：学生交流返校后首个学期开学后第1-16周受理，逾期视为自动放弃。",
+      "locator": "page 5, bullet 1",
+      "gloss_en": "A late application is treated as giving up automatically."
+    },
+    "single_application_only": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "Not addressed in the guide."
+    },
+    "decision_final": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "Not addressed in the guide.",
+      "note": "Falls back to the university rule (第四条 6: cannot be changed once approved)."
+    },
+    "required_documents": {
+      "state": "our_reading",
+      "value": [
+        "成绩单（原件在院系审核通过后提交）",
+        "课程大纲",
+        "课表",
+        "其他证明材料"
+      ],
+      "quote_zh": "学生提交成绩单原件",
+      "locator": "page 6 flowchart box 5; page 7 form screenshot",
+      "gloss_en": "The guide has no written list. The online form shown on page 7 has upload fields for transcript, syllabus, timetable and other supporting material, and the flow on page 6 includes handing in the original transcript.",
+      "note": "The four items come from field labels inside a small screenshot (上传成绩单 / 上传课程大纲 / 上传课表 / 上传其他证明材料), read from the image; treat as lower confidence than body text. The quote is the text of flowchart box 5."
+    },
+    "partner_agreement_required": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "Not addressed in the guide.",
+      "note": "Falls back to the university rule (programmes registered with the university)."
+    },
+    "special_course_exams": {
+      "state": "explicit",
+      "value": [
+        {
+          "course_zh": "计量经济学",
+          "course_en": "Econometrics (unofficial)",
+          "requirement_zh": "可申请参加学期期末考试（60 分及以上视为通过），或者参加下学期开学初的重修免修考（70 分及以上视为通过）",
+          "requirement_en": "Sit the semester final exam (60 or above passes), or the retake/waiver exam at the start of the next semester (70 or above passes)."
+        },
+        {
+          "course_zh": "金融计量",
+          "course_en": "Financial Econometrics (unofficial)",
+          "requirement_zh": "按照课程组老师要求，完成相应的院内笔试或者大作业",
+          "requirement_en": "As the course team requires: an in-college written test or a major assignment."
+        }
+      ],
+      "quote_zh": "计量经济学、金融计量不仅要满足学校学分转换的要求，同时要参加学院组织的课程考试，二者均符合要求后，方能转换。",
+      "locator": "page 3, bullet 2 and sub-bullets",
+      "gloss_en": "Econometrics and Financial Econometrics must both meet the university's transfer requirements and pass an examination organised by the college before they can be transferred.",
+      "more_quotes": [
+        {
+          "quote_zh": "计量经济学：可申请参加学期期末考试（60 分及以上视为通过），或者参加下学期开学初的重修免修考（70 分及以上视为通过）",
+          "locator": "page 3, sub-bullet 1"
+        },
+        {
+          "quote_zh": "金融计量：按照课程组老师要求，完成相应的院内笔试或者大作业",
+          "locator": "page 3, sub-bullet 2"
+        }
+      ]
+    },
+    "excluded_course_types": {
+      "state": "explicit",
+      "value": [
+        "在我校已修读课程（不得转换或豁免）",
+        "外校不及格课程（不得转换）",
+        "豁免不适用于：必修课、辅修专业课程",
+        "豁免不适用于：经管试验班各专业辅修模块要求修读的四门课程"
+      ],
+      "quote_zh": "在我校已修读课程不得申请学分转换或学分豁免",
+      "locator": "page 9, CANNOT, bullet 2",
+      "gloss_en": "Courses already taken at the home university cannot be transferred or exempted.",
+      "note": "Exemption limits are quoted in more_quotes.",
+      "more_quotes": [
+        {
+          "quote_zh": "必修课、辅修专业课程不能申请学分豁免",
+          "locator": "page 9, CANNOT, bullet 1"
+        },
+        {
+          "quote_zh": "专业选修课（经管试验班各专业辅修模块要求修读的四门课程除外）",
+          "locator": "page 4, bullet 1"
+        },
+        {
+          "quote_zh": "外校不及格课程不得申请学分转换",
+          "locator": "page 9, CANNOT, bullet 4"
+        }
+      ]
+    },
+    "exemption_fallback": {
+      "state": "explicit",
+      "value": "无对应课程时可申请学分豁免：专业限选、交叉模块、通识核心、个性化模块",
+      "quote_zh": "无法在我校课程体系中找到对应课程、不能实施学分转换的对方课程可申请专业限选、交叉模块、通识核心、个性化模块的学分豁免",
+      "locator": "page 9, CAN, bullet 1",
+      "gloss_en": "A host course with no home counterpart can be used to apply for exemption of restricted-elective, cross-disciplinary, general-core and individualised-module credits.",
+      "note": "Extra key. Page 4 lists what Antai exempts: 专业选修课 (with the exception quoted under excluded_course_types) and 个性化学分."
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "host-mit-18-01",
+  "side": "host",
+  "institution": "MIT OpenCourseWare",
+  "course_number": "18.01",
+  "title": "Single Variable Calculus",
+  "term": "Fall 2006",
+  "instructors": [
+    "Prof. David Jerison"
+  ],
+  "level": "Undergraduate",
+  "language": "en",
+  "urls": {
+    "home": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/",
+    "syllabus": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/pages/syllabus/",
+    "calendar": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/pages/calendar/"
+  },
+  "fetched_utc": "2026-12-04T22:17:41Z",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "attribution": "David Jerison. Single Variable Calculus. Fall 2006. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu/. License: Creative Commons BY-NC-SA.",
+  "attribution_format_source": {
+    "url": "https://mitocw.zendesk.com/hc/en-us/articles/5021398517019-How-do-I-properly-cite-my-reuse-of-MIT-OpenCourseWare-materials",
+    "verbatim_format": "[Author's Name]. [Course Title]. [Term]. Massachusetts Institute of Technology: MIT OpenCouseWare, https://ocw.mit.edu/. License: Creative Commons BY-NC-SA.",
+    "note": "OCW's own format line spells 'OpenCouseWare' (sic); the attribution above fills that format with the spelling corrected. Saved copy: sources/_licenses/mit-ocw-citation-guidance.txt"
+  },
+  "meeting_pattern_quote": "Lectures: 3 sessions / week, 1 hour / session\nRecitation: 2 sessions / week, 1 hour / session",
+  "units_quote": null,
+  "units_note": "No units/credits statement appears on the OCW home, syllabus or calendar page of this course.",
+  "sha256": {
+    "raw/home.html": "62fed83ba77681de51eeeb483926a74d6135cb9892f0e0b3aeb373247dca1da4",
+    "raw/syllabus.html": "db1f7b801a0ca625c3a399ec1aa8120fb5c7aec967469a044195a2e82f3f59b4",
+    "raw/calendar.html": "643e3b5c5193d3df9373d588b9e644b1e915f659615fabfeb14d2ef849809ddb"
+  },
+  "text_extraction": "sources/_tools/html2text.mjs"
+}

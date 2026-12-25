@@ -1,0 +1,32 @@
+{
+  "id": "home-ntu-econ-principles-102S116",
+  "side": "home",
+  "institution": "國立臺灣大學（臺大開放式課程 NTU OpenCourseWare）",
+  "title": "經濟學原理",
+  "title_en": "Principle of Economics",
+  "instructors": [
+    "林明仁"
+  ],
+  "term": "授課日期｜2013 年 9 月",
+  "language": "zh-Hant",
+  "urls": [
+    "https://ocw.aca.ntu.edu.tw/courses/102S116"
+  ],
+  "fetched_utc": "2026-12-05T01:05:42Z",
+  "license": "創用 CC「姓名標示-非商業性-相同方式分享」3.0 臺灣版 (CC BY-NC-SA 3.0 TW)",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/tw/",
+  "license_quote": "本作品除另有註明外，採創用 CC「姓名標示-非商業性-相同方式分享」3.0 臺灣版授權釋出。",
+  "license_policy_url": "https://ocw.aca.ntu.edu.tw/about/copyright",
+  "license_on_course_page": "課程頁本身印有上述授權句，並連到 https://creativecommons.org/licenses/by-nc-sa/3.0/tw/",
+  "license_exceptions": "授權句帶「除另有註明外」；網站版權聲明另列出個別素材可能適用的其他標章（例如「本作品由「著作權人XXXXX」授權本課程使用，您如需利用本作品，請另行向權利人取得授權。」、合理使用、公共領域等）。此處只保存課程頁文字，未下載講義或影片。",
+  "attribution": "經濟學原理（Principle of Economics），林明仁，臺大開放式課程，https://ocw.aca.ntu.edu.tw/courses/102S116",
+  "credits_quote": "學分數：4 學分",
+  "hours_quote": null,
+  "lecture_count_quote": "本課程共 40 講",
+  "dept_quote": "開課單位：經濟學系",
+  "schedule_form": "單元清單（40 講，標題含 Mankiw 教科書章號；無週次、無每單元時數）。涵蓋個體與總體。單元標題多為英文。",
+  "extraction": "node sources/_tools/html2text_zh.mjs raw/*.html --to=展開單元內容 > syllabus.txt",
+  "sha256": {
+    "raw/course-102S116.html": "1fbc37d8a3929015c0120c0d8dd424498fa31a92c5394d78221be473a33568c0"
+  }
+}

@@ -1,0 +1,9 @@
+# third-party originals: linked from the profiles, not redistributed
+rules/_sources/
+sources/*/raw/
+inbox/
+docs/hero.jpg
+node_modules/
+
+# internal notes
+sources/_licenses/mainland-syllabi-notes.md

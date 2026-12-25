@@ -1,0 +1,242 @@
+{
+  "id": "zju-2012",
+  "name_zh": "浙江大学本科生对外交流课程认定及学分转换管理暂行办法（2012年1月修订）",
+  "name_en": "Zhejiang University Interim Measures for Recognition of Courses and Transfer of Credits from Undergraduate External Exchange (revised January 2012) (unofficial English rendering)",
+  "issuer": "浙江大学本科生院",
+  "document_number": "浙大本发〔2012〕1号",
+  "issued_date": "2012-02-15",
+  "effective_date": null,
+  "effective_date_note": "The text says 本办法自发布之日起执行 (in force from the date of issue) without naming the date. The covering notice is dated 二○一二年二月十五日 and the imprint line says 2012年2月16日印发.",
+  "source_url": "https://mse.zju.edu.cn/_upload/article/files/c8/ca/ce6140504faea0358722fc3d102b/f2ac247f-fd9d-4617-a7f7-e7235822f2b4.pdf",
+  "viewed_utc": "2026-12-05T01:01Z",
+  "status_note": "Not confirmed as current. This is a 2012 interim measure, obtained from a school-level site (mse.zju.edu.cn), not from the Undergraduate School's own site. It replaced 浙大本发〔2010〕20号. Whether it has since been replaced was not checked.",
+  "overlay_of": null,
+  "params": {
+    "content_similarity_threshold": {
+      "state": "explicit",
+      "value": 0.7,
+      "quote_zh": "学生在接受学校所修课程,其相似度应与我校相关课程达到70%及以上。",
+      "locator": "一、（三）",
+      "gloss_en": "The similarity of a course taken at the host to the related home course should reach 70% or more.",
+      "note": "Stated as a requirement (应…达到70%及以上), with no 'generally'. The document does not say what the 70% is measured over or how."
+    },
+    "content_similarity_wording": {
+      "state": "explicit",
+      "value": "相似度应与我校相关课程达到70%及以上",
+      "quote_zh": "学生在接受学校所修课程,其相似度应与我校相关课程达到70%及以上。",
+      "locator": "一、（三）",
+      "gloss_en": "Similarity to the related home course should reach 70% or above.",
+      "note": "一、（二）adds a programme-fit test: 接受学校的课程,应基本符合我校相关院系专业教学计划对学生培养的要求。",
+      "more_quotes": [
+        {
+          "quote_zh": "接受学校的课程,应基本符合我校相关院系专业教学计划对学生培养的要求。",
+          "locator": "一、（二）"
+        }
+      ]
+    },
+    "who_decides_similarity": {
+      "state": "explicit",
+      "value": "任课教师或开课院（系）分管教学院长（系主任）审核；不能直接转换的课程由学生所在院系本科教育科认定；本科生院终审",
+      "quote_zh": "学生将“浙江大学本科生校外学分认定表”（一式两份）、对方学校提供的成绩单原件一份及复印件（正反两面）一份、修读课程的大纲及简介等材料，提交给开课院（系），经任课教师或开课院（系）分管教学院长（系主任）审核后，在同意转换的课程后面签字盖章（开课院系的公章）；学生修读课程如不能直接转换为我校的课程，则由学生所在院系本科教育科认定，签字盖章（学生所在院系的公章）。",
+      "locator": "二、（二）",
+      "gloss_en": "The course instructor or the offering school's vice-dean for teaching (department head) reviews and signs; courses that cannot be converted directly are recognised by the undergraduate office of the student's own school; the Undergraduate School gives final review.",
+      "note": "The document does not tie the 70% judgement to a named person; this is the reviewer chain for the application.",
+      "more_quotes": [
+        {
+          "quote_zh": "“浙江大学本科生校外学分认定表”一份留学生所在院系（附成绩单复印件），一份递交本科生院（附成绩单原件），由本科生院终审。",
+          "locator": "二、（二）第二段"
+        }
+      ]
+    },
+    "hours_per_credit": {
+      "state": "explicit",
+      "value": 16,
+      "quote_zh": "学分认定参照我校学分与学时对应关系，即1学分对应16学时。",
+      "locator": "一、（四）",
+      "gloss_en": "1 credit corresponds to 16 class hours."
+    },
+    "minutes_per_class_hour": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": "学分认定参照我校学分与学时对应关系，即1学分对应16学时。",
+      "locator": "一、（四）",
+      "gloss_en": "The length of a class hour is not given."
+    },
+    "counts_only_classroom_hours": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "学生在接受学校修读的课程，经论证，其层次低于我校培养计划相应课程规定的要求，或我校未开设对应课程，需根据该校学时与学分的对应关系，转换成与我校学时与学分的对应关系的相关课程（此学时数仅为接受学校的授课学时，不包含自修时间、课外作业的时间等），并给出相应的学时/学分数后，录入浙江大学现代教务管理系统。",
+      "locator": "二、（一）2",
+      "gloss_en": "The hours counted are only the host's teaching hours, excluding self-study and homework time.",
+      "note": "Scope: the bracketed sentence sits inside clause 2, which covers only (a) host courses judged to be at a lower level than the home course and (b) host courses with no home counterpart. For courses converted directly (clause 1) the home course's own credits/hours are entered and no hour count is described."
+    },
+    "credit_conversion_formula": {
+      "state": "our_reading",
+      "value": "direct match: enter the home course's own credits/hours; otherwise: home_credits = host_teaching_hours / 16, with host total hours = weekly hours * teaching weeks",
+      "quote_zh": "学生在接受学校修读的课程，经我校认定并能直接转换成我校课程的，其学分/学时数应该按照我校的课程学分/学时数录入至浙江大学现代教务管理系统。",
+      "locator": "二、（一）1; 二、（一）2; 一、（四）; 附件表头",
+      "gloss_en": "A host course that is recognised and converts directly to a home course is entered with the home course's credits/hours.",
+      "note": "No formula is written. Division by 16 is our reading of 一、（四）plus 二、（一）2. The attached form's column header 总学时（周学时*教学周）shows total hours are weekly hours times teaching weeks.",
+      "more_quotes": [
+        {
+          "quote_zh": "学生在接受学校修读的课程，经论证，其层次低于我校培养计划相应课程规定的要求，或我校未开设对应课程，需根据该校学时与学分的对应关系，转换成与我校学时与学分的对应关系的相关课程（此学时数仅为接受学校的授课学时，不包含自修时间、课外作业的时间等），并给出相应的学时/学分数后，录入浙江大学现代教务管理系统。",
+          "locator": "二、（一）2"
+        },
+        {
+          "quote_zh": "学分认定参照我校学分与学时对应关系，即1学分对应16学时。",
+          "locator": "一、（四）"
+        }
+      ]
+    },
+    "credit_conversion_worked_example": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "The document contains no worked example."
+    },
+    "rounding": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "No rounding rule and no example."
+    },
+    "converted_credits_must_not_be_lower": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "There is no clause requiring converted host credits to be at least the home course's credits.",
+      "note": "The only credit comparison is 二、（一）3, about host courses with more credits than the home course."
+    },
+    "min_total_hours_for_3_credit_course": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "No minimum is given.",
+      "note": "16 hours per credit is stated, but with no not-lower clause the document does not turn that into a minimum for a given home course."
+    },
+    "many_host_to_one_home_allowed": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "Combining several host courses into one home course is not addressed."
+    },
+    "one_host_to_many_home_allowed": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "学生在接受学校修读的课程学分大于我校的，经论证，可以申请转换为我校一门以上课程。",
+      "locator": "二、（一）3",
+      "gloss_en": "Where the host course carries more credits than the home course, after review the student may apply to convert it into more than one home course.",
+      "note": "Conditional on (a) host credits exceeding the home course's and (b) review (经论证). 一门以上 literally reads 'one or more'; the clause only makes sense as permitting more than one."
+    },
+    "same_course_reusable": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "Not addressed."
+    },
+    "prior_approval_required": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": "学生交流期满返校后，由本人提出学分转换申请，学生对照相应专业的培养计划，首先在浙江大学现代教务管理系统WEB服务管理子系统中进行网上申请。",
+      "locator": "二、首段",
+      "gloss_en": "No approval before departure is required by this document; the procedure starts after return."
+    },
+    "pass_required": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "The document does not say that a host course must be passed to be converted."
+    },
+    "grade_recording": {
+      "state": "explicit",
+      "value": "converted_to_home_scale",
+      "quote_zh": "学生在交流学习期间修读的课程，全部以接受学校课程的原有名称、学分、成绩记载，并按照对方学校提供的成绩说明，转换为浙江大学成绩。",
+      "locator": "二、（一）",
+      "gloss_en": "Courses are recorded under the host's original names, credits and grades, and converted to Zhejiang University grades following the host's grade explanation.",
+      "note": "The converted grade counts in the grade point: 学生的成绩单上记载原始的学分、成绩，系统内部将按照转换后的学分、成绩计算学分及绩点。",
+      "more_quotes": [
+        {
+          "quote_zh": "学生的成绩单上记载原始的学分、成绩，系统内部将按照转换后的学分、成绩计算学分及绩点。",
+          "locator": "二、（一）第二段"
+        }
+      ]
+    },
+    "application_window": {
+      "state": "explicit",
+      "value": "对外交流项目结束后第一个长学期的冬（夏）学期第五教学周前完成；网上系统于冬（夏）学期第六周关闭",
+      "quote_zh": "学生应于对外交流项目结束后第一个长学期的冬（夏）学期第五教学周前完成申请手续。",
+      "locator": "二、（二）1",
+      "gloss_en": "The student should complete the application before teaching week 5 of the winter (summer) term of the first long semester after the exchange programme ends.",
+      "more_quotes": [
+        {
+          "quote_zh": "网上学分认定系统于冬（夏）学期第六周关闭，逾期不予办理。",
+          "locator": "二、（二）1"
+        }
+      ]
+    },
+    "late_consequence": {
+      "state": "explicit",
+      "value": "逾期不予办理",
+      "quote_zh": "网上学分认定系统于冬（夏）学期第六周关闭，逾期不予办理。",
+      "locator": "二、（二）1",
+      "gloss_en": "The online system closes in week 6 of the winter (summer) term; late applications are not processed."
+    },
+    "single_application_only": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "课程认定和学分转换需一次办理完成。",
+      "locator": "三",
+      "gloss_en": "Course recognition and credit transfer must be completed in one go.",
+      "note": "The attached form repeats it for the student to sign: 提醒：学分转换需一次性完成。我已知晓。"
+    },
+    "decision_final": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": "保证成绩登记的真实性，若有篡改成绩者，则取消其课程认定和学分转换的资格。",
+      "locator": "四",
+      "gloss_en": "The document does not say that an approved result cannot be changed.",
+      "note": "It does say tampering with grades cancels eligibility: 保证成绩登记的真实性，若有篡改成绩者，则取消其课程认定和学分转换的资格。"
+    },
+    "required_documents": {
+      "state": "explicit",
+      "value": [
+        "“浙江大学本科生校外学分认定表”（一式两份）",
+        "对方学校提供的成绩单原件一份",
+        "成绩单复印件（正反两面）一份",
+        "修读课程的大纲及简介等材料"
+      ],
+      "quote_zh": "学生将“浙江大学本科生校外学分认定表”（一式两份）、对方学校提供的成绩单原件一份及复印件（正反两面）一份、修读课程的大纲及简介等材料，提交给开课院（系），经任课教师或开课院（系）分管教学院长（系主任）审核后，在同意转换的课程后面签字盖章（开课院系的公章）；学生修读课程如不能直接转换为我校的课程，则由学生所在院系本科教育科认定，签字盖章（学生所在院系的公章）。",
+      "locator": "二、（二）",
+      "gloss_en": "The external credit recognition form in duplicate, one original host transcript and one double-sided copy, and the syllabus and description of the courses taken."
+    },
+    "partner_agreement_required": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "接受学校必须是与我校签订了校际、院（系）际合作交流协议的大学。",
+      "locator": "一、（一）",
+      "gloss_en": "The host must be a university that has signed a university-level or school-level cooperation and exchange agreement with Zhejiang University."
+    },
+    "special_course_exams": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "No course-specific examination is mentioned."
+    },
+    "excluded_course_types": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": "研究类项目可视具体情况替换为生产实习类学分。",
+      "locator": "一、（三）",
+      "gloss_en": "No course type is excluded.",
+      "note": "Related clause: research-type programmes may be swapped for internship credits, 研究类项目可视具体情况替换为生产实习类学分。"
+    }
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "id": "sjtu-university-2026",
+  "name_zh": "本科生学分转换实施细则",
+  "name_en": "Implementation Rules for Undergraduate Credit Transfer (unofficial English rendering)",
+  "issuer": "上海交通大学教务处",
+  "document_number": null,
+  "issued_date": "2026-06-04",
+  "effective_date": "2026-06-20",
+  "source_url": "https://www.jwc.sjtu.edu.cn/info/1039/1094.htm",
+  "viewed_utc": "2026-12-05T01:01Z",
+  "status_note": "This is the text served at the Academic Affairs Office URL on the viewing date (page shows 发布日期：2026-06-04; Article 8 gives 2026-06-20 as the start date; server Last-Modified 2026-10-10). Not confirmed by any second source that no later revision exists. The page carries no document number. The six attached application forms were not opened.",
+  "overlay_of": null,
+  "params": {
+    "content_similarity_threshold": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": "学分转换前提为对方课程的教学内容及教学要求与申请转换的我校课程须一致或主体内容相近，对方课程需符合我校相关院(系)对学生的培养要求。",
+      "locator": "第二条 1",
+      "gloss_en": "No percentage is given; the rule is qualitative: content and requirements must be the same, or the main content similar.",
+      "note": "Do not apply a numeric cut-off under this profile. The 70% figure belongs to the Antai guide, not to this rule."
+    },
+    "content_similarity_wording": {
+      "state": "explicit",
+      "value": "一致或主体内容相近",
+      "quote_zh": "学分转换前提为对方课程的教学内容及教学要求与申请转换的我校课程须一致或主体内容相近，对方课程需符合我校相关院(系)对学生的培养要求。",
+      "locator": "第二条 1",
+      "gloss_en": "The host course's teaching content and requirements must be the same as, or in their main content similar to, the home course applied for; the host course must also fit the home school's training requirements."
+    },
+    "who_decides_similarity": {
+      "state": "explicit",
+      "value": "开课院(系)相关课程任课教师；通识核心课由教务处教材与公共课程建设办公室；个性化模块课程由学生所在院(系)教学秘书；之后由学生所在院(系)主管教学领导审核",
+      "quote_zh": "课程一致性及内容相近度由各开课院(系)相关课程任课教师予以认定，通识核心课由教务处教材与公共课程建设办公室负责认定，个性化模块课程由学生所在院(系)教学秘书认定。课程认定后由学生所在院(系)主管教学领导审核。",
+      "locator": "第四条 4",
+      "gloss_en": "The instructor of the corresponding course in the offering school decides sameness and similarity; general-education core courses are decided by the Academic Affairs Office's textbook and public-course unit; individualised-module courses by the teaching secretary of the student's school. The student's school leadership then reviews."
+    },
+    "hours_per_credit": {
+      "state": "explicit",
+      "value": 16,
+      "quote_zh": "学分认定及豁免参照我校学分与学时对应关系，即1学分对应16学时（每学时45分钟），且仅计算课堂上课所用学时。",
+      "locator": "第二条 4",
+      "gloss_en": "1 credit corresponds to 16 class hours."
+    },
+    "minutes_per_class_hour": {
+      "state": "explicit",
+      "value": 45,
+      "quote_zh": "学分认定及豁免参照我校学分与学时对应关系，即1学分对应16学时（每学时45分钟），且仅计算课堂上课所用学时。",
+      "locator": "第二条 4",
+      "gloss_en": "Each class hour is 45 minutes.",
+      "note": "The rule states the home class hour is 45 minutes. It does not say in words that a host class hour of another length must be rescaled to 45-minute units; the formula in 第三条 2 simply uses the host course's weekly classroom hours."
+    },
+    "counts_only_classroom_hours": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "学分认定及豁免参照我校学分与学时对应关系，即1学分对应16学时（每学时45分钟），且仅计算课堂上课所用学时。",
+      "locator": "第二条 4",
+      "gloss_en": "Only hours spent in classroom teaching are counted.",
+      "note": "Scope: the clause covers both credit transfer and credit exemption (学分认定及豁免), i.e. all cases under this rule. 第三条 2 repeats it as 每周课堂授课学时数."
+    },
+    "credit_conversion_formula": {
+      "state": "explicit",
+      "value": "home_credits = host_weekly_classroom_hours * host_actual_teaching_weeks / 16",
+      "quote_zh": "以交流学校课程每周课堂授课学时数为基数，乘以该课程实际授课周数，再除以16，所得数值即为我校可认定的该课程学分数。",
+      "locator": "第三条 2",
+      "gloss_en": "Weekly classroom teaching hours at the host, times actual teaching weeks, divided by 16, gives the credits the home university can recognise.",
+      "note": "The same paragraph excludes PE and practical/training courses from this formula: 体育、实践实训类课程不适用本换算方法。",
+      "more_quotes": [
+        {
+          "quote_zh": "体育、实践实训类课程不适用本换算方法。",
+          "locator": "第三条 2"
+        }
+      ]
+    },
+    "credit_conversion_worked_example": {
+      "state": "explicit",
+      "value": "（例如，某学生在交流学校学习的正式成绩单中某门课程学分登记为3分，实际该门课程每周课堂授课3学时，共12周。经换算（12*3/16=2.25）,可认定我校2学分。）",
+      "quote_zh": "（例如，某学生在交流学校学习的正式成绩单中某门课程学分登记为3分，实际该门课程每周课堂授课3学时，共12周。经换算（12*3/16=2.25）,可认定我校2学分。）",
+      "locator": "第三条 2",
+      "gloss_en": "A course shown as 3 credits on the host transcript, taught 3 classroom hours a week for 12 weeks: 12*3/16 = 2.25, recognised as 2 home credits.",
+      "note": "The comma after the closing bracket of the calculation is a half-width comma in the page."
+    },
+    "rounding": {
+      "state": "our_reading",
+      "value": "fraction not kept: 2.25 is recognised as 2 (whole credits)",
+      "quote_zh": "（例如，某学生在交流学校学习的正式成绩单中某门课程学分登记为3分，实际该门课程每周课堂授课3学时，共12周。经换算（12*3/16=2.25）,可认定我校2学分。）",
+      "locator": "第三条 2",
+      "gloss_en": "The only example turns 2.25 into 2 credits.",
+      "note": "No rounding rule is written. One example cannot tell rounding down from rounding to the nearest whole or half credit (2.25 gives 2 under all of these). Treat anything other than 'a fraction below .5 is dropped' as unknown."
+    },
+    "converted_credits_must_not_be_lower": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "申请学分转换的外校课程学分经换算后不得低于我校相应课程学分；申请豁免修读的我校学分数须由外校课程的学时数换算得出。",
+      "locator": "第二条 4",
+      "gloss_en": "For a transfer, the host course's credits after conversion must not be lower than the credits of the corresponding home course. For an exemption, the number of home credits exempted is computed from the host course's hours."
+    },
+    "min_total_hours_for_3_credit_course": {
+      "state": "our_reading",
+      "value": 48,
+      "quote_zh": "申请学分转换的外校课程学分经换算后不得低于我校相应课程学分；申请豁免修读的我校学分数须由外校课程的学时数换算得出。",
+      "locator": "第二条 4 + 第三条 2",
+      "gloss_en": "Not written as a number. 3 credits x 16 hours = 48 classroom hours follows from the two clauses if no rounding up is allowed.",
+      "note": "The figure 48 appears in the Antai guide (page 7), not in this document. Because the rounding rule is not written, whether e.g. 44 hours (2.75) could count as 3 is not answered here."
+    },
+    "many_host_to_one_home_allowed": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "The rule does not say whether several host courses may be combined to transfer one home course.",
+      "note": "The Antai guide allows it; this rule is silent."
+    },
+    "one_host_to_many_home_allowed": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": "同一课程仅可用于一次学分转换或学分豁免的申请。",
+      "locator": "第二条 3",
+      "gloss_en": "Not addressed directly.",
+      "note": "第二条 3 limits one course to one transfer-or-exemption application (see same_course_reusable). Whether a single application may map one host course to several home courses is not stated."
+    },
+    "same_course_reusable": {
+      "state": "explicit",
+      "value": false,
+      "quote_zh": "同一课程仅可用于一次学分转换或学分豁免的申请。",
+      "locator": "第二条 3",
+      "gloss_en": "The same course can be used for only one transfer or exemption application."
+    },
+    "prior_approval_required": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "参加海内外交流的学生在对方学校的选课方案应尽量参照我校制定的培养计划，首先选择与本专业该学年或学期相对应或相近的课程，同时可选择在对方学校修读辅修专业课程，选课方案必须经过所在院(系)认定后方可实施。",
+      "locator": "第四条 1",
+      "gloss_en": "The student's course-selection plan at the host must be approved by the student's own school before it is carried out.",
+      "note": "By whom: the student's school/department (所在院(系)). What is approved in advance is the selection plan, not the transfer of a named course; the rule does not ask for the home instructor's advance consent (the Antai guide does)."
+    },
+    "pass_required": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "学生须在对方学校取得“及格”及以上成绩的课程方能申请学分转换或豁免，“不及格”的课程不得申请。",
+      "locator": "第二条 5",
+      "gloss_en": "Only courses passed at the host can be applied for; failed courses cannot.",
+      "note": "The pass standard is the host's: 因国内外高校均各有自己的课程评价体系，“及格”标准以对方学校制定原则为准。",
+      "more_quotes": [
+        {
+          "quote_zh": "因国内外高校均各有自己的课程评价体系，“及格”标准以对方学校制定原则为准。",
+          "locator": "第二条 5"
+        }
+      ]
+    },
+    "grade_recording": {
+      "state": "explicit",
+      "value": "pass_no_gpa",
+      "quote_zh": "符合学分转换条件的课程经学生申请、院(系)认定及教务处审核可转换成我校对应课程的，按我校课程的代码、名称及学分登入，成绩记为“P”，不计入学积分统计。",
+      "locator": "第三条 1",
+      "gloss_en": "A transferred course is entered under the home course's code, name and credits; the grade is recorded as P and is left out of the grade-point statistics.",
+      "note": "Exempted credits are not shown on the transcript at all (第二条 2)."
+    },
+    "application_window": {
+      "state": "explicit",
+      "value": "交流返校后首个学期开学后第1-16周（外校转入学生：入学后首个学期第9-16周）",
+      "quote_zh": "学生交流返校后首个学期开学后第1-16周受理，外校转入学生于入学后首个学期第9-16周受理（因有两个月审查期），逾期视为自动放弃。",
+      "locator": "第五条 1",
+      "gloss_en": "Applications are accepted in weeks 1-16 of the first semester after returning from exchange (weeks 9-16 of the first semester after entry for students transferring in)."
+    },
+    "late_consequence": {
+      "state": "explicit",
+      "value": "逾期视为自动放弃",
+      "quote_zh": "学生交流返校后首个学期开学后第1-16周受理，外校转入学生于入学后首个学期第9-16周受理（因有两个月审查期），逾期视为自动放弃。",
+      "locator": "第五条 1",
+      "gloss_en": "A late application is treated as giving up automatically."
+    },
+    "single_application_only": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": "同一课程仅可用于一次学分转换或学分豁免的申请。",
+      "locator": "第二条 3",
+      "gloss_en": "The rule does not say that all courses must be handled in one application.",
+      "note": "It limits each course to one application (第二条 3) and fixes the result once approved (第四条 6)."
+    },
+    "decision_final": {
+      "state": "explicit",
+      "value": true,
+      "quote_zh": "学生申请学分转换或学分豁免经审核认定之后，不得更改。",
+      "locator": "第四条 6",
+      "gloss_en": "Once reviewed and approved, a transfer or exemption cannot be changed."
+    },
+    "required_documents": {
+      "state": "explicit",
+      "value": [
+        "对方学校正式成绩单原件",
+        "课程大纲",
+        "课表",
+        "成绩标准",
+        "作业等相关证明材料"
+      ],
+      "quote_zh": "申请学分转换及学分豁免均需提供对方学校正式成绩单原件、课程大纲、课表及成绩标准、作业等相关证明材料。",
+      "locator": "第四条 3",
+      "gloss_en": "Original official host transcript, course syllabus, timetable and grading standard, coursework and other supporting material.",
+      "note": "Uploaded online; the original transcript is handed to the registry after school-level approval and is not returned (第四条 5). Splitting 课表及成绩标准 into two items is our parsing."
+    },
+    "partner_agreement_required": {
+      "state": "our_reading",
+      "value": true,
+      "quote_zh": "本实施细则适用于在学校备案的海内外交流项目派出学生及外校转入学生的课程认定与学分转换工作。",
+      "locator": "第一条",
+      "gloss_en": "The rule applies to students sent out on exchange programmes registered with the university, and to students transferring in.",
+      "note": "The wording is 'programme registered with the university' (在学校备案), not 'partner agreement'. Value true means: a privately arranged stay outside a registered programme is outside the rule's scope."
+    },
+    "special_course_exams": {
+      "state": "not_stated",
+      "value": null,
+      "quote_zh": null,
+      "locator": null,
+      "gloss_en": "No course-specific examination is mentioned."
+    },
+    "excluded_course_types": {
+      "state": "explicit",
+      "value": [
+        "海外实习、科研见习等项目（不实施学分转换）",
+        "双学位交流（联合培养）项目（按项目协议执行）",
+        "在我校已修读课程内容的重复修读",
+        "不及格课程",
+        "体育、实践实训类课程（不适用换算公式）",
+        "豁免不适用于：必修课、辅修专业课程"
+      ],
+      "quote_zh": "海外实习、科研见习等项目不实施学分转换，纳入相应专业实习或生产实习体系获得成绩。",
+      "locator": "第一条",
+      "gloss_en": "Overseas internships and research placements get no credit transfer; they are graded inside the home internship system.",
+      "note": "Other exclusions are quoted in more_quotes. PE and practical courses are excluded from the hour formula only, not from transfer as such.",
+      "more_quotes": [
+        {
+          "quote_zh": "双学位交流（联合培养）项目的课程认定与学分转换根据项目协议执行。",
+          "locator": "第一条"
+        },
+        {
+          "quote_zh": "学生如在外校重复修读在我校已修读课程内容，返校后不得申请学分转换或学分豁免。",
+          "locator": "第二条 7"
+        },
+        {
+          "quote_zh": "（1）必修课、辅修专业课程不得豁免。",
+          "locator": "第二条 2（1）"
+        },
+        {
+          "quote_zh": "体育、实践实训类课程不适用本换算方法。",
+          "locator": "第三条 2"
+        }
+      ]
+    },
+    "exemption_fallback": {
+      "state": "explicit",
+      "value": "无对应课程时可申请学分豁免：部分专业限选、交叉模块、通识核心及个性化模块",
+      "quote_zh": "因双方学校课程体系存在差异，无法在我校课程体系中找到对应课程、不能实施学分转换的对方课程，经院(系)认定、教务处审核后可以作为部分专业限选、交叉模块、通识核心及个性化模块学分豁免修读依据。",
+      "locator": "第二条 2",
+      "gloss_en": "A host course with no home counterpart cannot be transferred but, after school and Academic Affairs review, can support an exemption from some restricted-elective, cross-disciplinary, general-education-core and individualised-module credits.",
+      "note": "Extra key, not in the required list. Exempted credits do not appear on the transcript: 豁免的学分不体现在成绩大表中，但会体现在学生修业情况查询及毕业资格审核体系中。",
+      "more_quotes": [
+        {
+          "quote_zh": "豁免的学分不体现在成绩大表中，但会体现在学生修业情况查询及毕业资格审核体系中。",
+          "locator": "第二条 2"
+        }
+      ]
+    }
+  }
+}

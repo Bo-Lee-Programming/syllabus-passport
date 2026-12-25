@@ -1,0 +1,32 @@
+{
+  "id": "home-ntu-linear-algebra-102S207",
+  "side": "home",
+  "institution": "國立臺灣大學（臺大開放式課程 NTU OpenCourseWare）",
+  "title": "線性代數",
+  "title_en": "Linear Algebra",
+  "instructors": [
+    "蘇柏青"
+  ],
+  "term": "授課日期｜2014 年 2 月",
+  "language": "zh-Hant",
+  "urls": [
+    "https://ocw.aca.ntu.edu.tw/courses/102S207"
+  ],
+  "fetched_utc": "2026-12-05T01:05:36Z",
+  "license": "創用 CC「姓名標示-非商業性-相同方式分享」3.0 臺灣版 (CC BY-NC-SA 3.0 TW)",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/tw/",
+  "license_quote": "本作品除另有註明外，採創用 CC「姓名標示-非商業性-相同方式分享」3.0 臺灣版授權釋出。",
+  "license_policy_url": "https://ocw.aca.ntu.edu.tw/about/copyright",
+  "license_on_course_page": "課程頁本身印有上述授權句，並連到 https://creativecommons.org/licenses/by-nc-sa/3.0/tw/",
+  "license_exceptions": "授權句帶「除另有註明外」；網站版權聲明另列出個別素材可能適用的其他標章（例如「本作品由「著作權人XXXXX」授權本課程使用，您如需利用本作品，請另行向權利人取得授權。」、合理使用、公共領域等）。此處只保存課程頁文字，未下載講義或影片。",
+  "attribution": "線性代數（Linear Algebra），蘇柏青，臺大開放式課程，https://ocw.aca.ntu.edu.tw/courses/102S207",
+  "credits_quote": "學分數：3 學分",
+  "hours_quote": null,
+  "lecture_count_quote": "本課程共 68 講",
+  "dept_quote": "開課單位：電機工程學系",
+  "schedule_form": "單元清單（68 講，依講次排列；無週次、無每單元時數）。單元標題為英文，課程概述為中文。",
+  "extraction": "node sources/_tools/html2text_zh.mjs raw/*.html --to=展開單元內容 > syllabus.txt",
+  "sha256": {
+    "raw/course-102S207.html": "c866154c74cf024a2383cb5757effffdb84555eaebbc739e0a759c7c394b297b"
+  }
+}

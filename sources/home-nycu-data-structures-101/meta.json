@@ -1,0 +1,32 @@
+{
+  "id": "home-nycu-data-structures-101",
+  "side": "home",
+  "institution": "國立陽明交通大學（NYCU OCW；課程頁寫「本課程是由 國立陽明交通大學資訊工程學系 提供。」）",
+  "title": "資料結構",
+  "title_en": "Data Structure",
+  "instructors": [
+    "彭文志"
+  ],
+  "term": "101學年度",
+  "language": "zh-Hant",
+  "urls": [
+    "https://ocw.nycu.edu.tw/?post_type=course_page&p=83453"
+  ],
+  "fetched_utc": "2026-12-05T01:05:47Z",
+  "license": "創用 CC『姓名標示-非商業性-相同方式分享』臺灣版授權條款4.0（網站聲明原文如此；聲明頁未連結到任何 creativecommons.org 條款網址）",
+  "license_url": null,
+  "license_quote": "本網站所授權釋出的課程教材除另有註明外，係採取 創用 CC 『姓名標示-非商業性-相同方式分享』臺灣版授權條款4.0為主。",
+  "license_policy_url": "https://ocw.nycu.edu.tw/?openedu=copyright-declaration",
+  "license_on_course_page": "課程頁本身沒有 CC 標章，只有頁尾一行並連到網站聲明：「本網站內容僅供學術使用，嚴禁任何商業行為。 使用條款 ｜ 版權聲明」",
+  "license_exceptions": "聲明帶「除另有註明外」及「為主」；頁尾另寫「僅供學術使用，嚴禁任何商業行為」。此處只保存課程頁文字，未下載講義或影片。",
+  "attribution": "資料結構（Data Structure），彭文志，國立陽明交通大學開放式課程，https://ocw.nycu.edu.tw/?post_type=course_page&p=83453",
+  "credits_quote": "課程學分 | 3學分",
+  "hours_quote": null,
+  "lecture_count_quote": null,
+  "dept_quote": "授課教師 | 資訊工程學系 彭文志老師",
+  "schedule_form": "有按週的課程行事曆（第一週至第十八週，含上課日期與進度），另有課程章節表（單元一至九）與影音週次表。主題名稱為英文。無每週時數。",
+  "extraction": "node sources/_tools/html2text_zh.mjs raw/*.html \"--from=Data Structure - 101\" --to=課程專區 > syllabus.txt",
+  "sha256": {
+    "raw/course-p83453.html": "dc86c9df73bc31fa307e31b5b6a4ade4103b9a1e0676421e684c37b6b793e91f"
+  }
+}

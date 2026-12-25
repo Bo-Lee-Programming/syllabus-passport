@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Syllabus Passport</title>
+<meta name="description" content="Check an exchange course against your home university's written credit-transfer rule, unit by unit, with every claim linked to the source line.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <strong>Syllabus Passport</strong>
+    <span class="tag">Will this exchange course count back home? Counted against the written rule, line by line.</span>
+  </div>
+  <nav class="modes" aria-label="View">
+    <button data-view="plan" class="on">Student</button>
+    <button data-view="own">Your courses</button>
+    <button data-view="review">Reviewer</button>
+    <button data-view="packet">Packet</button>
+    <button data-view="method">Method</button>
+  </nav>
+</header>
+
+<p class="notice" id="notice"></p>
+
+<main id="app" aria-live="polite"><p class="loading">Loading the course library…</p></main>
+
+<footer class="foot">
+  <p>Unofficial reading of public documents. Not affiliated with or endorsed by any university named here. The course instructor and the home faculty decide; this tool only counts.</p>
+  <p id="foot-data"></p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

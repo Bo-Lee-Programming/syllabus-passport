@@ -1,0 +1,1004 @@
+[
+ {
+  "home": "home-ntu-linear-algebra-102S207",
+  "host": "host-mit-18-06",
+  "home_course": "線性代數 (Linear Algebra), 國立臺灣大學（臺大開放式課程 NTU OpenCourseWare）",
+  "host_course": "18.06 Linear Algebra, Spring 2010",
+  "home_units": [
+   {
+    "id": "U1",
+    "title": "Basic Concepts on Matrices and Vectors"
+   },
+   {
+    "id": "U2",
+    "title": "System of Linear Equations"
+   },
+   {
+    "id": "U3",
+    "title": "Gaussian Elimination"
+   },
+   {
+    "id": "U4",
+    "title": "The language of set theory"
+   },
+   {
+    "id": "U5",
+    "title": "Span of a Set of Vectors"
+   },
+   {
+    "id": "U6",
+    "title": "Linear Dependence and Linear Independence"
+   },
+   {
+    "id": "U7",
+    "title": "Matrix Multiplication"
+   },
+   {
+    "id": "U8",
+    "title": "Invertibility and Elementary Matrices"
+   },
+   {
+    "id": "U9",
+    "title": "Column Correspondence Theorem"
+   },
+   {
+    "id": "U10",
+    "title": "The Inverse of a Matrix"
+   },
+   {
+    "id": "U11",
+    "title": "Linear Transformations and Matrices"
+   },
+   {
+    "id": "U12",
+    "title": "Composition and Invertibility of Linear Transformations"
+   },
+   {
+    "id": "U13",
+    "title": "Determinants"
+   },
+   {
+    "id": "U14",
+    "title": "Subspaces and their properties"
+   },
+   {
+    "id": "U15",
+    "title": "Basis and Dimension I"
+   },
+   {
+    "id": "U16",
+    "title": "The Dimension of Subspaces associated with a Matrix"
+   },
+   {
+    "id": "U17",
+    "title": "Coordinate Systems"
+   },
+   {
+    "id": "U18",
+    "title": "Matrix Representations of Linear Operators I"
+   },
+   {
+    "id": "U19",
+    "title": "Eigenvalues, Eigenvectors, and Diagonalization"
+   },
+   {
+    "id": "U20",
+    "title": "The Characteristic Polynomial"
+   },
+   {
+    "id": "U21",
+    "title": "Diagonalization of Matrices"
+   },
+   {
+    "id": "U22",
+    "title": "The Geometry of Vectors Dot Product"
+   },
+   {
+    "id": "U23",
+    "title": "Orthogonal Vectors"
+   },
+   {
+    "id": "U24",
+    "title": "Orthogonal Projections"
+   },
+   {
+    "id": "U25",
+    "title": "Least Squares Approximations and Orthogonal Projection Matrices"
+   },
+   {
+    "id": "U26",
+    "title": "Orthogonal Matrices and Operators"
+   },
+   {
+    "id": "U27",
+    "title": "Symmetric Matrices"
+   },
+   {
+    "id": "U28",
+    "title": "Vector Spaces and Their Subspaces"
+   },
+   {
+    "id": "U29",
+    "title": "Linear Transformation"
+   },
+   {
+    "id": "U30",
+    "title": "Basis and Dimension II"
+   },
+   {
+    "id": "U31",
+    "title": "Matrix Representations of Linear Operators II"
+   },
+   {
+    "id": "U32",
+    "title": "The Matrix Representations of the Inverse of an Invertible Linear Operator"
+   },
+   {
+    "id": "U33",
+    "title": "Eigenvalues and Eigenvectors of a Matrix Representations of a Linear Operator"
+   },
+   {
+    "id": "U34",
+    "title": "Inner Product Spaces"
+   }
+  ],
+  "host_units": [
+   {
+    "id": "L7",
+    "title": "The nullspace: Solving Ax = 0 |"
+   },
+   {
+    "id": "L5",
+    "title": "Transposes and permutations"
+   },
+   {
+    "id": "L28",
+    "title": "Positive definite matrices |"
+   },
+   {
+    "id": "L15",
+    "title": "Projections and subspaces |"
+   },
+   {
+    "id": "L20",
+    "title": "Applications of determinants"
+   },
+   {
+    "id": "L34",
+    "title": "Choice of basis"
+   },
+   {
+    "id": "L3",
+    "title": "Matrix operations and inverses |"
+   },
+   {
+    "id": "L29",
+    "title": "Matrices in engineering"
+   },
+   {
+    "id": "L26",
+    "title": "Differential equations |"
+   },
+   {
+    "id": "L2",
+    "title": "Elimination with matrices |"
+   },
+   {
+    "id": "L1",
+    "title": "The geometry of linear equations |"
+   },
+   {
+    "id": "L33",
+    "title": "Linear transformations |"
+   },
+   {
+    "id": "L11",
+    "title": "The four fundamental subspaces"
+   },
+   {
+    "id": "L6",
+    "title": "Vector spaces and subspaces |"
+   },
+   {
+    "id": "L9",
+    "title": "Row reduced echelon form |"
+   },
+   {
+    "id": "L19",
+    "title": "Formulas for determinants |"
+   },
+   {
+    "id": "L8",
+    "title": "Rectangular PA = LU and Ax = b"
+   },
+   {
+    "id": "L21",
+    "title": "Eigenvalues and eigenvectors |"
+   },
+   {
+    "id": "L30",
+    "title": "Similar matrices |"
+   },
+   {
+    "id": "L22",
+    "title": "Diagonalization |"
+   },
+   {
+    "id": "L32",
+    "title": "Fourier series, FFT, complex matrices |"
+   },
+   {
+    "id": "L31",
+    "title": "Singular value decomposition"
+   },
+   {
+    "id": "L16",
+    "title": "Least squares approximations |"
+   },
+   {
+    "id": "L35",
+    "title": "Linear programming |"
+   },
+   {
+    "id": "L14",
+    "title": "Orthogonality"
+   },
+   {
+    "id": "L17",
+    "title": "Gram-Schmidt and A = QR"
+   },
+   {
+    "id": "L38",
+    "title": "Numerical linear algebra |"
+   },
+   {
+    "id": "L4",
+    "title": "LU and LDU factorization |"
+   },
+   {
+    "id": "L27",
+    "title": "Symmetric matrices |"
+   },
+   {
+    "id": "L23",
+    "title": "Markov matrices"
+   },
+   {
+    "id": "L18",
+    "title": "Properties of determinants |"
+   },
+   {
+    "id": "L13",
+    "title": "Graphs and networks |"
+   },
+   {
+    "id": "L39",
+    "title": "Computational science |"
+   },
+   {
+    "id": "L10",
+    "title": "Basis and dimension |"
+   }
+  ]
+ },
+ {
+  "home": "home-ntu-statistics-102S113",
+  "host": "host-mit-18-05",
+  "home_course": "統計學 (Statistics), 國立臺灣大學（臺大開放式課程 NTU OpenCourseWare）",
+  "host_course": "18.05 Introduction to Probability and Statistics, Spring 2022",
+  "home_units": [
+   {
+    "id": "U1",
+    "title": "敘述統計量"
+   },
+   {
+    "id": "U2",
+    "title": "機率"
+   },
+   {
+    "id": "U3",
+    "title": "分離隨機變數"
+   },
+   {
+    "id": "U4",
+    "title": "連續隨機變數"
+   },
+   {
+    "id": "U5",
+    "title": "常態分佈"
+   },
+   {
+    "id": "U6",
+    "title": "抽樣分配"
+   },
+   {
+    "id": "U7",
+    "title": "點估計與區間估計"
+   },
+   {
+    "id": "U8",
+    "title": "假設檢定"
+   },
+   {
+    "id": "U9",
+    "title": "T 檢定"
+   },
+   {
+    "id": "U10",
+    "title": "卡方檢定"
+   },
+   {
+    "id": "U11",
+    "title": "單向變異數分析"
+   },
+   {
+    "id": "U12",
+    "title": "相關與迴歸"
+   },
+   {
+    "id": "U13",
+    "title": "無母數分析"
+   }
+  ],
+  "host_units": [
+   {
+    "id": "C17",
+    "title": "NHST: Rejection Regions, z-Test"
+   },
+   {
+    "id": "C13",
+    "title": "Bayesian Updating: Continuous Prior, Discrete Data"
+   },
+   {
+    "id": "C3",
+    "title": "Conditional Probability, Independence, and Bayes’ Theorem"
+   },
+   {
+    "id": "C10",
+    "title": "Introduction to Statistics, Examples, Likelihood, MLE"
+   },
+   {
+    "id": "S2",
+    "title": "Binomial Distributions; Derangements"
+   },
+   {
+    "id": "C5b",
+    "title": "Continuous Random Variables (continued)"
+   },
+   {
+    "id": "S8",
+    "title": "Simulation and Computation of NHST"
+   },
+   {
+    "id": "C12",
+    "title": "Predictive Probabilities, Bayesian Updating: Odds"
+   },
+   {
+    "id": "C26",
+    "title": "Linear and Multiple Regression"
+   },
+   {
+    "id": "C14",
+    "title": "Continuous Data with Continuous Priors (Optional)"
+   },
+   {
+    "id": "C5a",
+    "title": "Variance of Discrete Variables; Continuous Random Variables"
+   },
+   {
+    "id": "C15",
+    "title": "Beta Distributions, Conjugate Priors; Choosing Priors"
+   },
+   {
+    "id": "C7",
+    "title": "Joint Distributions: Independence, Covariance, and Correlation"
+   },
+   {
+    "id": "C6b",
+    "title": "Law of Large Numbers, Central Limit Theorem, Histograms"
+   },
+   {
+    "id": "C16",
+    "title": "Choosing Priors; Probability Intervals"
+   },
+   {
+    "id": "C20",
+    "title": "Comparison of Bayes and NHST"
+   },
+   {
+    "id": "C24",
+    "title": "Bootstrap Confidence Intervals"
+   },
+   {
+    "id": "S7",
+    "title": "Significance Testing and the Probability of Hypotheses"
+   },
+   {
+    "id": "C11",
+    "title": "Bayesian Updating: Discrete Priors"
+   },
+   {
+    "id": "C22",
+    "title": "Confidence Intervals"
+   },
+   {
+    "id": "S9",
+    "title": "Simulating Confidence Intervals"
+   },
+   {
+    "id": "C4",
+    "title": "Discrete Random Variables: Expected Value"
+   },
+   {
+    "id": "C19",
+    "title": "NHST: Distributions Related to Normal Distributions (Chi Square, ANOVA)"
+   },
+   {
+    "id": "S10",
+    "title": "Bootstrap Confidence Intervals"
+   },
+   {
+    "id": "C2",
+    "title": "Probability Basics"
+   },
+   {
+    "id": "S6",
+    "title": "Discretized Continuous Bayesian Updating"
+   },
+   {
+    "id": "C6a",
+    "title": "Continuous Random Variables: Expected Value and Variance; Histograms"
+   },
+   {
+    "id": "C23",
+    "title": "Confidence Intervals (continued)"
+   },
+   {
+    "id": "S3",
+    "title": "Histograms"
+   },
+   {
+    "id": "C18",
+    "title": "NHST (continued) (t-Tests)"
+   },
+   {
+    "id": "S5",
+    "title": "Discrete Bayesian Updating"
+   },
+   {
+    "id": "C1",
+    "title": "Counting"
+   },
+   {
+    "id": "S1",
+    "title": "Birthday Matches"
+   },
+   {
+    "id": "S4",
+    "title": "Covariance and Correlation"
+   }
+  ]
+ },
+ {
+  "home": "home-ntu-statistics-102S113",
+  "host": "host-mit-6-041",
+  "home_course": "統計學 (Statistics), 國立臺灣大學（臺大開放式課程 NTU OpenCourseWare）",
+  "host_course": "6.041 Probabilistic Systems Analysis and Applied Probability, Fall 2010",
+  "home_units": [
+   {
+    "id": "U1",
+    "title": "敘述統計量"
+   },
+   {
+    "id": "U2",
+    "title": "機率"
+   },
+   {
+    "id": "U3",
+    "title": "分離隨機變數"
+   },
+   {
+    "id": "U4",
+    "title": "連續隨機變數"
+   },
+   {
+    "id": "U5",
+    "title": "常態分佈"
+   },
+   {
+    "id": "U6",
+    "title": "抽樣分配"
+   },
+   {
+    "id": "U7",
+    "title": "點估計與區間估計"
+   },
+   {
+    "id": "U8",
+    "title": "假設檢定"
+   },
+   {
+    "id": "U9",
+    "title": "T 檢定"
+   },
+   {
+    "id": "U10",
+    "title": "卡方檢定"
+   },
+   {
+    "id": "U11",
+    "title": "單向變異數分析"
+   },
+   {
+    "id": "U12",
+    "title": "相關與迴歸"
+   },
+   {
+    "id": "U13",
+    "title": "無母數分析"
+   }
+  ],
+  "host_units": [
+   {
+    "id": "L19",
+    "title": "Weak law of large numbers |"
+   },
+   {
+    "id": "L4",
+    "title": "Counting |"
+   },
+   {
+    "id": "L1",
+    "title": "Probability models and axioms"
+   },
+   {
+    "id": "L21",
+    "title": "Bayesian statistical inference - I |"
+   },
+   {
+    "id": "L13",
+    "title": "Bernoulli process |"
+   },
+   {
+    "id": "L9",
+    "title": "Multiple continuous random variables"
+   },
+   {
+    "id": "L5",
+    "title": "Discrete random variables; probability mass functions; expectations"
+   },
+   {
+    "id": "L10",
+    "title": "Continuous Bayes rule; derived distributions |"
+   },
+   {
+    "id": "L14",
+    "title": "Poisson process - I"
+   },
+   {
+    "id": "L17",
+    "title": "Markov chains - II |"
+   },
+   {
+    "id": "L12",
+    "title": "Iterated expectations; sum of a random number of random variables |"
+   },
+   {
+    "id": "L20",
+    "title": "Central limit theorem"
+   },
+   {
+    "id": "L23",
+    "title": "Classical statistical inference - I"
+   },
+   {
+    "id": "L16",
+    "title": "Markov chains - I"
+   },
+   {
+    "id": "L8",
+    "title": "Continuous random variables |"
+   },
+   {
+    "id": "L24",
+    "title": "Classical inference - II |"
+   },
+   {
+    "id": "L3",
+    "title": "Independence"
+   },
+   {
+    "id": "L22",
+    "title": "Bayesian statistical inference - II |"
+   },
+   {
+    "id": "L6",
+    "title": "Discrete random variable examples; joint PMFs |"
+   },
+   {
+    "id": "L7",
+    "title": "Multiple discrete random variables: expectations, conditioning, independence"
+   },
+   {
+    "id": "L18",
+    "title": "Markov chains - III"
+   },
+   {
+    "id": "L15",
+    "title": "Poisson process - II |"
+   },
+   {
+    "id": "L2",
+    "title": "Conditioning and Bayes’ rule |"
+   },
+   {
+    "id": "L25",
+    "title": "Classical inference - III; course overview |"
+   },
+   {
+    "id": "L11",
+    "title": "Derived distributions; convolution; covariance and correlation"
+   }
+  ]
+ },
+ {
+  "home": "home-ntu-econ-principles-102S116",
+  "host": "host-mit-14-01",
+  "home_course": "經濟學原理 (Principle of Economics), 國立臺灣大學（臺大開放式課程 NTU OpenCourseWare）",
+  "host_course": "14.01 Principles of Microeconomics, Fall 2023",
+  "home_units": [
+   {
+    "id": "U2",
+    "title": "Ten principles of Economics"
+   },
+   {
+    "id": "U3",
+    "title": "微積分"
+   },
+   {
+    "id": "U4",
+    "title": "Supply and Demand (Ch.4)"
+   },
+   {
+    "id": "U5",
+    "title": "Elasticity and its Application (Ch.5)"
+   },
+   {
+    "id": "U6",
+    "title": "Supply, Demand, and Government Policies (Ch.6)"
+   },
+   {
+    "id": "U7",
+    "title": "Efficiency of Markets (Ch.7)"
+   },
+   {
+    "id": "U8",
+    "title": "The Costs of Taxation (Ch.8)"
+   },
+   {
+    "id": "U9",
+    "title": "International Trade (Ch.9)"
+   },
+   {
+    "id": "U10",
+    "title": "The Costs of Production (Ch.13)"
+   },
+   {
+    "id": "U11",
+    "title": "Firms in Competitive Market (Ch.14)"
+   },
+   {
+    "id": "U12",
+    "title": "Monopoly (Ch.15)"
+   },
+   {
+    "id": "U13",
+    "title": "Monopolistic Competition (Ch.16)"
+   },
+   {
+    "id": "U14",
+    "title": "Oligopoly (Ch.17)"
+   },
+   {
+    "id": "U15",
+    "title": "The Market For the Factors of the Production (Ch.18)"
+   },
+   {
+    "id": "U16",
+    "title": "Earnings and Discrimination (Ch.19)"
+   },
+   {
+    "id": "U17",
+    "title": "Externalities (Ch.10)"
+   },
+   {
+    "id": "U18",
+    "title": "Public Goods and Common Resources (Ch.11)"
+   },
+   {
+    "id": "U19",
+    "title": "Income Inequality and Poverty (Ch.20)"
+   },
+   {
+    "id": "U20",
+    "title": "The Theory of Consumer Choice (Ch.21)"
+   },
+   {
+    "id": "U21",
+    "title": "Frontiers of Microeconomics (Ch.22)"
+   },
+   {
+    "id": "U22",
+    "title": "Measuring a Nation's Income (Ch.23)"
+   },
+   {
+    "id": "U23",
+    "title": "Production and Growth (Ch.25)"
+   },
+   {
+    "id": "U24",
+    "title": "Saving, Investment, and the Financial System (Ch.26)"
+   },
+   {
+    "id": "U25",
+    "title": "The Basic Tools of Finance (Ch.27)"
+   },
+   {
+    "id": "U26",
+    "title": "Unemployment (Ch.28)"
+   },
+   {
+    "id": "U27",
+    "title": "The Monetary System (Ch.29)"
+   },
+   {
+    "id": "U28",
+    "title": "Money Growth and Inflation (Ch.30)"
+   },
+   {
+    "id": "U29",
+    "title": "Open-Economy Macroeconomics: Basic Concepts (Ch.31)"
+   },
+   {
+    "id": "U30",
+    "title": "Aggregate Demand and Aggregate Supply (Ch.33)"
+   },
+   {
+    "id": "U31",
+    "title": "The Influence of Monetary and Fiscal Policy on Aggregate Demand (Ch.34)"
+   }
+  ],
+  "host_units": [
+   {
+    "id": "L11",
+    "title": "Monopoly I"
+   },
+   {
+    "id": "L9",
+    "title": "Supply and Demand & Consumer/Producer Surplus"
+   },
+   {
+    "id": "L1",
+    "title": "Introduction and Supply & Demand"
+   },
+   {
+    "id": "L6",
+    "title": "Costs"
+   },
+   {
+    "id": "L18",
+    "title": "Introduction to Trade"
+   },
+   {
+    "id": "L25",
+    "title": "Behavioral Economics"
+   },
+   {
+    "id": "L19",
+    "title": "International Trade: Welfare and Policy"
+   },
+   {
+    "id": "L20",
+    "title": "Uncertainty"
+   },
+   {
+    "id": "L5",
+    "title": "Production Theory"
+   },
+   {
+    "id": "L22",
+    "title": "Efficiency and Equity"
+   },
+   {
+    "id": "L3",
+    "title": "Budget Constraints and Constrained Choice"
+   },
+   {
+    "id": "L14",
+    "title": "Oligopoly II"
+   },
+   {
+    "id": "L4",
+    "title": "Demand Curves and Income/Substitution Effects"
+   },
+   {
+    "id": "L12",
+    "title": "Monopoly II"
+   },
+   {
+    "id": "L15",
+    "title": "Input Markets I—Labor Market"
+   },
+   {
+    "id": "L24",
+    "title": "Externalities"
+   },
+   {
+    "id": "L7",
+    "title": "Competition I"
+   },
+   {
+    "id": "L21",
+    "title": "Social Insurance"
+   },
+   {
+    "id": "L13",
+    "title": "Oligopoly I"
+   },
+   {
+    "id": "L8",
+    "title": "Competition II"
+   },
+   {
+    "id": "L2",
+    "title": "Preferences and Utility Functions"
+   },
+   {
+    "id": "L10",
+    "title": "Welfare Economics"
+   },
+   {
+    "id": "L17",
+    "title": "Making Choices over Time"
+   },
+   {
+    "id": "L26",
+    "title": "Healthcare Economics"
+   },
+   {
+    "id": "L23",
+    "title": "Government Redistribution and Taxation"
+   },
+   {
+    "id": "L16",
+    "title": "Input Markets II—Labor and Capital"
+   }
+  ]
+ },
+ {
+  "home": "home-nycu-data-structures-101",
+  "host": "host-mit-6-006",
+  "home_course": "資料結構 (Data Structure), 國立陽明交通大學（NYCU OpenCourseWare）",
+  "host_course": "6.006 Introduction to Algorithms, Spring 2020",
+  "home_units": [
+   {
+    "id": "U1",
+    "title": "Introduction (Concepts, Recursion, Algorithm Analysis)"
+   },
+   {
+    "id": "U2",
+    "title": "Arrays"
+   },
+   {
+    "id": "U3",
+    "title": "Stacks & Queues"
+   },
+   {
+    "id": "U4",
+    "title": "Lists"
+   },
+   {
+    "id": "U5",
+    "title": "Trees"
+   },
+   {
+    "id": "U6",
+    "title": "Graphs"
+   },
+   {
+    "id": "U7",
+    "title": "Sorting"
+   },
+   {
+    "id": "U8",
+    "title": "Hashing"
+   },
+   {
+    "id": "U9",
+    "title": "Advanced Data Structures"
+   }
+  ],
+  "host_units": [
+   {
+    "id": "L1",
+    "title": "Introduction"
+   },
+   {
+    "id": "L5",
+    "title": "Linear Sorting"
+   },
+   {
+    "id": "L3",
+    "title": "Sorting"
+   },
+   {
+    "id": "L8",
+    "title": "Binary Heaps"
+   },
+   {
+    "id": "L17",
+    "title": "Dynamic Programming, Part 3: APSP, Parens, Piano"
+   },
+   {
+    "id": "L9",
+    "title": "Breadth-First Search"
+   },
+   {
+    "id": "L19",
+    "title": "Complexity"
+   },
+   {
+    "id": "L16",
+    "title": "Dynamic Programming, Part 2: Subproblems"
+   },
+   {
+    "id": "L4",
+    "title": "Hashing"
+   },
+   {
+    "id": "L18",
+    "title": "Dynamic Programming, Part 4: Pseudopolynomials"
+   },
+   {
+    "id": "L11",
+    "title": "Weighted Shortest Paths"
+   },
+   {
+    "id": "L13",
+    "title": "Dijkstra’s Algorithm"
+   },
+   {
+    "id": "L6",
+    "title": "Binary Trees, Part 1"
+   },
+   {
+    "id": "L14",
+    "title": "Johnson’s Algorithm"
+   },
+   {
+    "id": "L15",
+    "title": "Dynamic Programming, Part 1: Recursive Algorithms"
+   },
+   {
+    "id": "L21",
+    "title": "Algorithms—Next Steps"
+   },
+   {
+    "id": "L12",
+    "title": "Bellman-Ford"
+   },
+   {
+    "id": "L10",
+    "title": "Depth-First Search"
+   },
+   {
+    "id": "L7",
+    "title": "Binary Trees, Part 2: AVL"
+   },
+   {
+    "id": "L2",
+    "title": "Data Structures"
+   }
+  ]
+ }
+]

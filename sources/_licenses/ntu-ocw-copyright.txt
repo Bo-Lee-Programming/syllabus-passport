@@ -1,0 +1,37 @@
+URL: https://ocw.aca.ntu.edu.tw/about/copyright
+Fetched (UTC): 2026-12-05T01:05:52Z
+Method: curl -L with a browser User-Agent; text extracted with sources/_tools/html2text_zh.mjs (page <main> content, verbatim, one line per paragraph).
+Link target of the phrase 創用 CC 『姓名標示-非商業性-相同方式分享』臺灣版授權條款 in the page HTML: https://creativecommons.org/licenses/by-nc-sa/3.0/tw/ (link title attribute: 前往姓名標示─非商業性─相同方式分享 3.0 台灣（開啟新視窗）)
+----- page text below -----
+### FILE: ntu-copyright.html
+### TITLE: 版權聲明 - 臺大開放式課程
+版權聲明
+本網站所引用各素材之授權方式，請以該素材授權條件所連結之版權標章版本為準。請詳見網站引用素材版權聲明。
+本網站所授權釋出的課程教材除另有註明外，係採取 創用 CC 『姓名標示-非商業性-相同方式分享』臺灣版授權條款 為主。
+- 版權標章 -
+本作品由「著作權人XXXXX」授權本課程使用，您如需利用本作品，請另行向權利人取得授權。 This work is licensed by the entity(ies) for the use of OCW ONLY. The copyright belongs to the above mentioned licensor(s).
+本網站係以著作權法第46、50、52、65條合理使用本件作品。 This work is used subject to the fair use doctrine of Article 46, 50, 52, 65 Taiwan Copyright Act.
+本作品屬公共領域之著作(ex:公共財或已超過著作財產權存續期間)。 This work is in the public domain because it is ineligible for copyright protection and its term of copyright has expired.
+- Wiki版權標章 -
+公共領域 (public domain)
+The copyright holder of this file allows anyone to use it for any purpose, provided that the copyright holder is properly attributed. Redistribution, derivative work, commercial use, and all other use is permitted.
+Copyleft: This work of art is free; you can redistribute it and/or modify it according to terms of the Free Art License.
+You will find a specimen of this license on the site Copyleft Attitude Free Art License 1.3 as well as on other sites.
+- GNU版權標章 -
+任何人都可以在自由軟體基金會所公開發行之GNU自由文件協議證書（GFDL）1.2或者之後的版本的授權下，複製、分發、和／或修改此文件；不附帶恆常章節、封面及封底文字等其他附帶條件。
+- CC版權標章 -
+姓名標示
+著作人選擇此種授權條款時，利用人只要依照著作人指定的方式標章姓名，就可以自由利用、分享著作
+姓名標示-禁止改作
+著作人選擇此種授權條款時，利用人只要依著作人指定的方式標章姓名，就可以自由利用、分享該著作。但利用人不可以將原著作改作成另一衍生著作。
+姓名標示-相同方式分享
+著作人選擇此授權條款時，利用人只要依著 作人指定的方式標示姓名，就可以自由利用該著作。若您將他人著作轉變或改作成衍生著作，必須採用與原著作相同或相容的創用CC授權條款，始得散布該衍生著作。如果不想受到上述限制，必須與原著作人另外取得授權。
+姓名標示-非商業性
+著作人選擇此授權條款時，利用人只要依著作人指定的方式標示姓名，且在非商業性用途下，就能自由使用、分享或改作原著作。利用人若將該著作用於商業性用途，必須另外取得授權。
+如欲商業性使用，須另取得著作權人授權。
+姓名標示-非商業性-禁止改作
+著作人選擇此授權條款時，利用人只要標示其指定的方式標示姓名，且在非商業性用途的情況下，就能自由使用、分享著作，但不可以改作。
+如欲改作或商業性使用，須另取得著作權人授權。
+姓名標示-非商業性-相同方式分享
+著作人選擇此種授權條款時，利用人只要依著作人指定的方式標示姓名，且在非商業性用途的情況下，就能夠自由利用與改作。因「相同方式分享」的限制，衍生著作也必須採用與原著相同的授權條款，才能散布衍生著作。
+如欲為商業性使用，或想將衍生著作採用其他授權方式，須另取得著作權人授權。
